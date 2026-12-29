@@ -1,0 +1,5 @@
+{
+  "version": "1.3.3",
+  "buildTime": "2026-12-11T14:10:00+07:00",
+  "notes": "Fix kecepatan Auto-Sync (<1 detik), anti-drop klik, & indikator status Cloud"
+}

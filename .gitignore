@@ -1,0 +1,8 @@
+# Rendered media & large binary exports
+hasil-konten/
+video-assets/
+
+# Deployment & OS metadata
+.netlify/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#6D28D9" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>Crazypreneur Hub — Reminder & Content Manager</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="stylesheet" href="./styles.css?v=1.3.3" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- TOP BAR -->
+    <header class="topbar">
+      <div class="brand">
+        <img src="./icon.svg" alt="Logo" class="brand-logo" />
+        <div>
+          <div class="brand-title"><span>CRAZY</span>PRENEUR HUB</div>
+          <div class="brand-sub" id="todayLabel">Memuat jadwal...</div>
+        </div>
+      </div>
+      <div class="top-actions">
+        <button class="icon-btn" id="btnSyncTop" title="Sync Google Sheets">🔄 Sync</button>
+        <button class="icon-btn accent" id="btnNotifyTop" title="Aktifkan Notifikasi">🔔</button>
+      </div>
+    </header>
+
+    <div class="toast" id="toast"></div>
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+
+      <!-- TAB 1: HARI INI (DASHBOARD) -->
+      <section class="tab-panel active" id="tab-today">
+        <div class="card card-hero">
+          <div class="hero-top">
+            <span class="pill pill-purple" id="countdownBadge">⏳ TARGET BERIKUTNYA</span>
+            <span class="pill pill-green" id="syncBadge">Mode Lokal</span>
+          </div>
+          <div style="font-size:15px;font-weight:800;" id="countdownTitle">Comeback Launch @crazypreneur_</div>
+          <div style="font-size:12px;color:#C4B5FD;margin-top:2px;" id="countdownSub">Minggu, 20 Des 2026 • 18:30 WIB</div>
+          <div class="countdown-box">
+            <div class="cd-cell"><div class="cd-num" id="cdDays">00</div><div class="cd-lbl">Hari</div></div>
+            <div class="cd-cell"><div class="cd-num" id="cdHours">00</div><div class="cd-lbl">Jam</div></div>
+            <div class="cd-cell"><div class="cd-num" id="cdMins">00</div><div class="cd-lbl">Menit</div></div>
+            <div class="cd-cell"><div class="cd-num" id="cdSecs">00</div><div class="cd-lbl">Detik</div></div>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-label">Persiapan (10-19 Des)</div>
+            <div class="stat-value" id="statPrepVal">0/22</div>
+            <div class="stat-sub" id="statPrepPct">0% selesai</div>
+            <div class="progress-bar"><div class="progress-fill" id="barPrep" style="width:0%"></div></div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Konten Q1 (Des-Mar)</div>
+            <div class="stat-value" id="statPostVal">0/59</div>
+            <div class="stat-sub" id="statPostReady">0 Siap Tayang</div>
+            <div class="progress-bar"><div class="progress-fill" id="barPost" style="width:0%"></div></div>
+          </div>
+        </div>
+
+        <div class="quick-grid">
+          <button class="btn btn-primary" id="btnSendBriefing">📲 Kirim Briefing Telegram</button>
+          <button class="btn" id="btnExportIcsQuick">📅 Export Kalender (.ics)</button>
+        </div>
+
+        <div class="sec-head">
+          <div class="sec-title">🚨 Deadline Mendesak &amp; Hari Ini</div>
+          <span class="pill pill-amber" id="urgentCount">0 item</span>
+        </div>
+        <div id="urgentList"></div>
+
+        <div class="sec-head">
+          <div class="sec-title">🎬 Jadwal Upload Terdekat</div>
+        </div>
+        <div id="upcomingPostList"></div>
+
+        <div class="sec-head">
+          <div class="sec-title">📱 Story Harian Faceless</div>
+        </div>
+        <div class="card" id="storyTodayCard"></div>
+      </section>
+
+      <!-- TAB 2: KONTEN (59 POSTS) -->
+      <section class="tab-panel" id="tab-content">
+        <div class="sec-head" style="margin-top:0;">
+          <div class="sec-title">🎬 Content Plan (20 Des - 31 Mar)</div>
+          <button class="btn btn-primary btn-sm" id="btnAddPost">+ Konten</button>
+        </div>
+
+        <input type="search" class="search-input" id="searchPost" placeholder="Cari ID, hook, momen (Imlek, Ramadan, THR)..." />
+
+        <div class="filter-row" id="monthFilters">
+          <button class="chip active" data-month="ALL">Semua (59)</button>
+          <button class="chip" data-month="MOMEN">⭐ Momen Besar</button>
+          <button class="chip" data-month="Des 2026">Des 26</button>
+          <button class="chip" data-month="Jan 2027">Jan 27</button>
+          <button class="chip" data-month="Feb 2027">Feb 27</button>
+          <button class="chip" data-month="Mar 2027">Mar 27</button>
+          <button class="chip" data-month="PENDING">Belum Tayang</button>
+        </div>
+
+        <div id="contentList"></div>
+      </section>
+
+      <!-- TAB 3: CHECKLIST PERSIAPAN -->
+      <section class="tab-panel" id="tab-checklist">
+        <div class="sec-head" style="margin-top:0;">
+          <div class="sec-title">✅ Persiapan (10 - 19 Des 2026)</div>
+          <button class="btn btn-primary btn-sm" id="btnAddChecklist">+ Tugas</button>
+        </div>
+
+        <div class="filter-row" id="chkFilters">
+          <button class="chip active" data-chk="ALL">Semua</button>
+          <button class="chip" data-chk="BELUM">Belum Selesai</button>
+          <button class="chip" data-chk="WAJIB">Prioritas Wajib</button>
+          <button class="chip" data-chk="SELESAI">Selesai</button>
+        </div>
+
+        <div id="checklistContainer"></div>
+      </section>
+
+      <!-- TAB 4: TARGET & ANALYTICS -->
+      <section class="tab-panel" id="tab-target">
+        <div class="filter-row" id="targetSubTabs">
+          <button class="chip active" data-sub="weekly">📊 Weekly Analytics (W1-W15)</button>
+          <button class="chip" data-sub="roadmap">🗺️ Roadmap 12 Bulan</button>
+        </div>
+
+        <div id="weeklySection">
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-label">Total Net Follower</div>
+              <div class="stat-value" id="totNetFol">0</div>
+              <div class="stat-sub">Basis awal: 9.359</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-label">Total Revenue Q1</div>
+              <div class="stat-value" id="totRev">Rp 0</div>
+              <div class="stat-sub" id="totLeadsSales">0 Leads • 0 Sales</div>
+            </div>
+          </div>
+          <div id="weeklyList"></div>
+        </div>
+
+        <div id="roadmapSection" style="display:none;">
+          <div class="card card-hero">
+            <div class="stat-label" style="color:#DDD6FE;">Proyeksi 12 Bulan (Des 2026 - Nov 2027)</div>
+            <div style="font-size:22px;font-weight:800;margin-top:4px;" id="rmTotRev">Rp 0</div>
+            <div style="font-size:12px;color:#C4B5FD;margin-top:2px;" id="rmTotMeta">Target 95.009 Followers • 16.350 Leads</div>
+          </div>
+          <div id="roadmapList"></div>
+        </div>
+      </section>
+
+      <!-- TAB 5: SETUP & NOTIFIKASI -->
+      <section class="tab-panel" id="tab-setup">
+        <div class="card">
+          <div class="sec-title" style="margin-bottom:10px;">🔔 Pengaturan Notifikasi HP Android</div>
+          <div class="grid-2">
+            <div>
+              <label class="label">Briefing Pagi (WIB)</label>
+              <input type="time" class="input" id="setMorningTime" value="08:00" />
+            </div>
+            <div>
+              <label class="label">Reminder Upload (WIB)</label>
+              <input type="time" class="input" id="setH1Time" value="17:30" />
+            </div>
+          </div>
+          <div class="grid-2">
+            <div>
+              <label class="label">Jam Tayang Konten</label>
+              <input type="time" class="input" id="setUploadTime" value="18:30" />
+            </div>
+            <div>
+              <label class="label">Nama Partner</label>
+              <input type="text" class="input" id="setPartnerName" placeholder="Partner" />
+            </div>
+          </div>
+          <div class="quick-grid" style="margin-bottom:0;">
+            <button class="btn btn-primary" id="btnEnableBrowserNotif">🔔 Izinkan &amp; Tes Notif HP</button>
+            <button class="btn" id="btnExportIcs">📅 Unduh Kalender (.ics)</button>
+          </div>
+          <div class="helper-note">
+            <b>Rekomendasi untuk HP Android berdua:</b> Import file <code>.ics</code> ke <b>Google Calendar bersama</b> + hubungkan <b>Telegram Bot</b> di bawah agar alarm berbunyi bahkan saat aplikasi ditutup.
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="sec-title" style="margin-bottom:10px;">📲 Koneksi Telegram Bot (Grup Berdua)</div>
+          <label class="label">Telegram Bot Token (dari @BotFather)</label>
+          <input type="text" class="input" id="setTgToken" placeholder="123456789:AAHxxxxxxx..." />
+          <label class="label">Telegram Group Chat ID (diawali tanda minus)</label>
+          <input type="text" class="input" id="setTgChatId" placeholder="-1001234567890" />
+          <div class="quick-grid" style="margin-bottom:0;">
+            <button class="btn btn-primary" id="btnSaveSettings">💾 Simpan Pengaturan</button>
+            <button class="btn btn-green" id="btnTestTelegram">✈️ Tes Kirim ke Grup</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="sec-title" style="margin-bottom:10px;">☁️ Sinkronisasi 2-Arah Google Sheets</div>
+          <label class="label">Google Apps Script Web App URL (Opsional)</label>
+          <input type="url" class="input" id="setScriptUrl" placeholder="https://script.google.com/macros/s/.../exec" />
+          <div class="quick-grid" style="margin-bottom:0;">
+            <button class="btn" id="btnPullSync">⬇️ Tarik dari Sheets</button>
+            <button class="btn btn-primary" id="btnPushSync">⬆️ Simpan ke Sheets</button>
+          </div>
+          <div class="helper-note" id="syncDebugStatus" style="margin-top:8px;font-weight:600;">
+            Status Cloud: Menunggu koneksi...
+          </div>
+          <div class="helper-note">
+            Tempel Web App URL dari <code>Crazypreneur_Telegram_Bot.gs</code> agar perubahan status di HP kamu dan HP partner langsung tersinkron ke Google Sheets.
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="sec-title" style="margin-bottom:10px;">🚀 Pembaruan Aplikasi Otomatis</div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+            <div>
+              <div style="font-size:13px;font-weight:700;" id="appVersionLabel">Versi: v1.3.3</div>
+              <div class="helper-note" id="appVersionNote" style="margin-top:2px;">Otomatis mengecek pembaruan dari Desktop.</div>
+            </div>
+            <button class="btn btn-primary btn-sm" id="btnCheckUpdate">🔄 Cek Update</button>
+          </div>
+          <div class="helper-note">
+            Setiap kali kamu memperbarui aplikasi dari Desktop, HP kamu &amp; partner akan otomatis mengunduh versi terbaru tanpa install ulang.
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="sec-title" style="margin-bottom:10px;">💾 Backup / Transfer Data Manual</div>
+          <div class="quick-grid" style="margin-bottom:0;">
+            <button class="btn" id="btnExportJson">📤 Export JSON</button>
+            <button class="btn" id="btnResetData" style="color:#FCA5A5;">♻️ Reset Default</button>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- BOTTOM NAV -->
+    <nav class="bottom-nav">
+      <button class="nav-btn active" data-tab="today"><span class="nav-ico">🏠</span>Hari Ini</button>
+      <button class="nav-btn" data-tab="content"><span class="nav-ico">🎬</span>Konten</button>
+      <button class="nav-btn" data-tab="checklist"><span class="nav-ico">✅</span>Persiapan</button>
+      <button class="nav-btn" data-tab="target"><span class="nav-ico">📊</span>Target</button>
+      <button class="nav-btn" data-tab="setup"><span class="nav-ico">⚙️</span>Setup</button>
+    </nav>
+  </div>
+
+  <!-- MODAL: TAMBAH KONTEN -->
+  <div class="modal-backdrop" id="modalPost">
+    <div class="modal-sheet">
+      <div class="modal-head">
+        <div class="modal-title">Tambah Jadwal Konten</div>
+        <button class="icon-btn" data-close="modalPost">✕</button>
+      </div>
+      <div class="grid-2">
+        <div><label class="label">ID Konten</label><input class="input" id="newPostId" placeholder="CP-060" /></div>
+        <div><label class="label">Tanggal Tayang</label><input type="date" class="input" id="newPostDate" /></div>
+      </div>
+      <div class="grid-2">
+        <div>
+          <label class="label">Pilar</label>
+          <select class="input" id="newPostPilar">
+            <option>STUDI KASUS</option>
+            <option>CASHFLOW &amp; MARGIN</option>
+            <option>SISTEM BISNIS</option>
+            <option>FAKTA BISNIS</option>
+            <option>SOLUSI &amp; DEMO</option>
+          </select>
+        </div>
+        <div>
+          <label class="label">Funnel</label>
+          <select class="input" id="newPostFunnel">
+            <option>ToFu</option><option>MoFu</option><option>BoFu</option>
+          </select>
+        </div>
+      </div>
+      <div class="grid-2">
+        <div>
+          <label class="label">Format</label>
+          <select class="input" id="newPostFormat">
+            <option>Faceless Reels</option><option>Carousel</option><option>Reels Pendek</option><option>Reels Demo</option>
+          </select>
+        </div>
+        <div><label class="label">Momen Spesial</label><input class="input" id="newPostMomen" value="Reguler" /></div>
+      </div>
+      <label class="label">Judul / Hook Utama</label>
+      <input class="input" id="newPostHook" placeholder="Tulis hook cover / 3 detik pertama..." />
+      <label class="label">CTA &amp; Keyword ManyChat</label>
+      <input class="input" id="newPostCta" placeholder="Contoh: Komen 'CASHFLOW'..." />
+      <button class="btn btn-primary" id="saveNewPost">Simpan Konten</button>
+    </div>
+  </div>
+
+  <!-- MODAL: TAMBAH CHECKLIST -->
+  <div class="modal-backdrop" id="modalChecklist">
+    <div class="modal-sheet">
+      <div class="modal-head">
+        <div class="modal-title">Tambah Tugas Persiapan</div>
+        <button class="icon-btn" data-close="modalChecklist">✕</button>
+      </div>
+      <label class="label">Nama Tugas</label>
+      <input class="input" id="newChkTitle" placeholder="Contoh: Rekam video demo workbook" />
+      <div class="grid-2">
+        <div><label class="label">Kategori</label><input class="input" id="newChkCat" value="Produksi" /></div>
+        <div><label class="label">Target Tanggal</label><input type="date" class="input" id="newChkDate" /></div>
+      </div>
+      <label class="label">Prioritas</label>
+      <select class="input" id="newChkPrio">
+        <option>Wajib</option><option>Penting</option><option>Opsional</option>
+      </select>
+      <label class="label">Catatan / Detail</label>
+      <input class="input" id="newChkDetail" placeholder="Detail singkat tugas..." />
+      <button class="btn btn-primary" id="saveNewChk">Simpan Tugas</button>
+    </div>
+  </div>
+
+  <!-- MODAL: EDIT WEEKLY ANALYTICS -->
+  <div class="modal-backdrop" id="modalWeekly">
+    <div class="modal-sheet">
+      <div class="modal-head">
+        <div class="modal-title" id="modalWeeklyTitle">Update Evaluasi Mingguan</div>
+        <button class="icon-btn" data-close="modalWeekly">✕</button>
+      </div>
+      <input type="hidden" id="editWeekIdx" />
+      <div class="grid-2">
+        <div><label class="label">Follower Awal</label><input type="number" class="input" id="ewFolAwal" /></div>
+        <div><label class="label">Follower Akhir</label><input type="number" class="input" id="ewFolAkhir" /></div>
+      </div>
+      <div class="grid-2">
+        <div><label class="label">Total Reach</label><input type="number" class="input" id="ewReach" /></div>
+        <div><label class="label">Total Saves</label><input type="number" class="input" id="ewSaves" /></div>
+      </div>
+      <div class="grid-2">
+        <div><label class="label">Profile Visits</label><input type="number" class="input" id="ewVisits" /></div>
+        <div><label class="label">New Leads (ManyChat)</label><input type="number" class="input" id="ewLeads" /></div>
+      </div>
+      <div class="grid-2">
+        <div><label class="label">Total Sales (Unit)</label><input type="number" class="input" id="ewSales" /></div>
+        <div><label class="label">Revenue (Rp)</label><input type="number" class="input" id="ewRev" /></div>
+      </div>
+      <button class="btn btn-primary" id="saveWeeklyEdit">Simpan Evaluasi Minggu Ini</button>
+    </div>
+  </div>
+
+  <script src="./data.js?v=1.3.3"></script>
+  <script src="./app.js?v=1.3.3"></script>
+</body>
+</html>

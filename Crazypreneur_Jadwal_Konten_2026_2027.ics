@@ -1,0 +1,1313 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Crazypreneur Hub//Content Reminder//ID
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Crazypreneur Content & Target
+X-WR-TIMEZONE:Asia/Jakarta
+BEGIN:VEVENT
+UID:cp-chk-1@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20261210T090000
+DTEND;TZID=Asia/Jakarta:20261210T093000
+SUMMARY:[Persiapan #1] Perbaiki typo Display Name
+DESCRIPTION:Prioritas: Wajib\nUbah 'Crazy Enterpreneur' jadi 'Crazy Entrepreneur | Sistem & Cashflow'.
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Deadline Persiapan @crazypreneur_
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-chk-2@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20261210T090000
+DTEND;TZID=Asia/Jakarta:20261210T093000
+SUMMARY:[Persiapan #2] Aktifkan Kategori Akun Bisnis/Edukasi
+DESCRIPTION:Prioritas: Wajib\nPilih 'Education' atau 'Business Consultant' dan tampilkan di profil.
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Deadline Persiapan @crazypreneur_
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-chk-3@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20261210T090000
+DTEND;TZID=Asia/Jakarta:20261210T093000
+SUMMARY:[Persiapan #3] Pertajam Bio dengan Value Proposition jelas
+DESCRIPTION:Prioritas: Wajib\n3 baris: Siapa dibantu + Solusi cashflow/sistem + CTA ke Free Workbook.
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Deadline Persiapan @crazypreneur_
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-chk-4@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20261210T090000
+DTEND;TZID=Asia/Jakarta:20261210T093000
+SUMMARY:[Persiapan #4] Audit & catat baseline Instagram Insights
+DESCRIPTION:Prioritas: Wajib\nScreenshot demografi usia\, kota\, jam aktif\, & 5 post tertinggi saves-nya.
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Deadline Persiapan @crazypreneur_
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-chk-5@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20261211T090000
+DTEND;TZID=Asia/Jakarta:20261211T093000
+SUMMARY:[Persiapan #5] Ganti link bit.ly/infocuanonline ke Micro-Landing Page
+DESCRIPTION:Prioritas: Wajib\nPindah ke Lynk.id / Mayar / Scalev (URL rapi\, maks 3 tombol utama).
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Deadline Persiapan @crazypreneur_
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-chk-6@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20261211T090000
+DTEND;TZID=Asia/Jakarta:20261211T093000
+SUMMARY:[Persiapan #6] Finalisasi Lead Magnet: Business Clarity Workbook
+DESCRIPTION:Prioritas: Wajib\nRapikan PDF/Notion\, pasang branding @crazypreneur_\, tambah halaman CTA WA/Waitlist.
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Deadline Persiapan @crazypreneur_
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-chk-7@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20261212T090000
+DTEND;TZID=Asia/Jakarta:20261212T093000
+SUMMARY:[Persiapan #7] Buat Owned Audience (WA Channel / Email List)
+DESCRIPTION:Prioritas: Wajib\nBuat WA Channel atau MailerLite/Brevo agar leads aman dari perubahan algoritma.
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Deadline Persiapan @crazypreneur_
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-chk-8@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20261212T090000
+DTEND;TZID=Asia/Jakarta:20261212T093000
+SUMMARY:[Persiapan #8] Desain 5 Cover Highlight seragam (Hitam-Ungu-Putih)
+DESCRIPTION:Prioritas: Wajib\nCover minimalis senada logo CRAZY PRENEUR.
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Deadline Persiapan @crazypreneur_
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-chk-9@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20261213T090000
+DTEND;TZID=Asia/Jakarta:20261213T093000
+SUMMARY:[Persiapan #9] Isi Highlight 1 (MULAI DI SINI) & 2 (FREEBIES)
+DESCRIPTION:Prioritas: Wajib\nSlide manifesto akun\, masalah yang diselesaikan\, dan preview workbook.
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Deadline Persiapan @crazypreneur_
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-chk-10@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20261213T090000
+DTEND;TZID=Asia/Jakarta:20261213T093000
+SUMMARY:[Persiapan #10] Isi Highlight 3 (STUDI KASUS) & 4 (TOOLS & PRODUK)
+DESCRIPTION:Prioritas: Penting\nRekap analisis terbaik + teaser waitlist Template Cashflow & HPP.
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Deadline Persiapan @crazypreneur_
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-chk-11@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20261214T090000
+DTEND;TZID=Asia/Jakarta:20261214T093000
+SUMMARY:[Persiapan #11] Siapkan Highlight 5 (REVIEW / HASIL)
+DESCRIPTION:Prioritas: Opsional\nKumpulkan screenshot komentar/DM positif lama sebagai social proof.
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Deadline Persiapan @crazypreneur_
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-chk-12@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20261214T090000
+DTEND;TZID=Asia/Jakarta:20261214T093000
+SUMMARY:[Persiapan #12] Setup ManyChat / Auto-DM Keyword
+DESCRIPTION:Prioritas: Wajib\nTrigger otomatis: CLARITY\, CASHFLOW\, SISTEM\, KIT\, TOOLS\, OS\, 33\, BUNDLE.
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Deadline Persiapan @crazypreneur_
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-chk-13@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20261214T090000
+DTEND;TZID=Asia/Jakarta:20261214T093000
+SUMMARY:[Persiapan #13] Setup Meta Business Suite untuk Scheduling
+DESCRIPTION:Prioritas: Wajib\nHubungkan IG ke FB Page & Meta Business Suite untuk jadwal mingguan.
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Deadline Persiapan @crazypreneur_
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-chk-14@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20261215T090000
+DTEND;TZID=Asia/Jakarta:20261215T093000
+SUMMARY:[Persiapan #14] Lock Template Carousel Dark Editorial (8 Slide)
+DESCRIPTION:Prioritas: Wajib\nHitam-ungu-putih\; perbanyak grafik data\, tabel & ikon bersih.
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Deadline Persiapan @crazypreneur_
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-chk-15@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20261215T090000
+DTEND;TZID=Asia/Jakarta:20261215T093000
+SUMMARY:[Persiapan #15] Buat 3 Master Template Faceless Reels (CapCut)
+DESCRIPTION:Prioritas: Wajib\n1) Kinetic Typography + Grafik\; 2) B-Roll Gelap\; 3) Screen-Recording Demo.
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Deadline Persiapan @crazypreneur_
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-chk-16@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20261216T090000
+DTEND;TZID=Asia/Jakarta:20261216T093000
+SUMMARY:[Persiapan #16] Kumpulkan Library B-Roll & Sound Effect Faceless
+DESCRIPTION:Prioritas: Penting\n30-50 klip B-roll bisnis/uang/kantor + 5 SFX transisi.
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Deadline Persiapan @crazypreneur_
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-chk-17@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20261216T090000
+DTEND;TZID=Asia/Jakarta:20261216T093000
+SUMMARY:[Persiapan #17] Rancang Outline Produk Low-Ticket #1 (Cashflow & HPP Kit)
+DESCRIPTION:Prioritas: Penting\nSusun struktur Excel/Sheets Cashflow + Kalkulator HPP untuk rilis 31 Jan.
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Deadline Persiapan @crazypreneur_
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-chk-18@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20261217T090000
+DTEND;TZID=Asia/Jakarta:20261217T093000
+SUMMARY:[Persiapan #18] Kunci Jadwal Batching Mingguan di Kalender
+DESCRIPTION:Prioritas: Wajib\nSabtu 2 jam (skrip)\, Minggu 3-4 jam (desain/edit)\, Senin 30 mnt (scheduling).
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Deadline Persiapan @crazypreneur_
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-chk-19@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20261217T090000
+DTEND;TZID=Asia/Jakarta:20261217T093000
+SUMMARY:[Persiapan #19] Tulis Skrip & Outline Konten Revival (CP-001 s.d CP-007)
+DESCRIPTION:Prioritas: Wajib\nSelesaikan skrip 7 konten periode 20-31 Desember.
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Deadline Persiapan @crazypreneur_
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-chk-20@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20261218T090000
+DTEND;TZID=Asia/Jakarta:20261218T093000
+SUMMARY:[Persiapan #20] Desain & Edit 4 Konten Pembuka (CP-001 s.d CP-004)
+DESCRIPTION:Prioritas: Wajib\nSelesaikan aset final Carousel & Reels minggu pertama.
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Deadline Persiapan @crazypreneur_
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-chk-21@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20261219T090000
+DTEND;TZID=Asia/Jakarta:20261219T093000
+SUMMARY:[Persiapan #21] Jadwalkan Batch 1 + Uji Coba Auto-DM ManyChat
+DESCRIPTION:Prioritas: Wajib\nSchedule CP-001 s.d CP-004 & tes komen keyword pakai akun kedua.
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Deadline Persiapan @crazypreneur_
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-chk-22@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20261219T090000
+DTEND;TZID=Asia/Jakarta:20261219T093000
+SUMMARY:[Persiapan #22] Aktifkan Sinkronisasi Threads (@crazypreneur_)
+DESCRIPTION:Prioritas: Opsional\nSiapkan 3 utas pendek Threads pembuka dari inti Carousel Desember.
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Deadline Persiapan @crazypreneur_
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-001@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20261220T183000
+DTEND;TZID=Asia/Jakarta:20261220T190000
+SUMMARY:Upload CP-001 (Faceless Reels) [Comeback Launch]
+DESCRIPTION:Hook: Kenapa bisnis anak muda sering mati di bulan ke-6? Bukan karena produknya jelek.\nPilar: FAKTA BISNIS (ToFu)\nCTA: Follow @crazypreneur_ untuk seri sistem bisnis 2027
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-001!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-001!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-002@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20261222T183000
+DTEND;TZID=Asia/Jakarta:20261222T190000
+SUMMARY:Upload CP-002 (Carousel) [Hari Ibu (22 Des)]
+DESCRIPTION:Hook: Edisi Hari Ibu: Cara Bangun Bisnis Rumahan yang Sehat Tanpa Mengorbankan Waktu Keluarga.\nPilar: CASHFLOW & MARGIN (MoFu)\nCTA: Share ke ibu atau pasanganmu yang sedang merintis usaha
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-002!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-002!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-003@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20261224T183000
+DTEND;TZID=Asia/Jakarta:20261224T190000
+SUMMARY:Upload CP-003 (Carousel)
+DESCRIPTION:Hook: Omzet 30 Juta\, Tapi Akhir Bulan Saldo Nol? Cek 5 Kebocoran Ini.\nPilar: CASHFLOW & MARGIN (MoFu)\nCTA: Save postingan ini buat cek keuangan usahamu akhir tahun
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-003!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-003!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-004@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20261225T183000
+DTEND;TZID=Asia/Jakarta:20261225T190000
+SUMMARY:Upload CP-004 (Reels Pendek) [Natal & Payday Des]
+DESCRIPTION:Hook: Realita Akhir Tahun: Kerja 14 Jam Sehari Bukan Tanda Bisnis Sehat.\nPilar: FAKTA BISNIS (ToFu)\nCTA: Setuju atau tidak? Tulis refleksi bisnismu di komentar
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-004!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-004!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-005@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20261227T183000
+DTEND;TZID=Asia/Jakarta:20261227T190000
+SUMMARY:Upload CP-005 (Carousel) [Payday Akhir Tahun]
+DESCRIPTION:Hook: Cara Pisahkan Uang Pribadi & Bisnis dalam 15 Menit (Aturan 3 Rekening).\nPilar: SISTEM BISNIS (MoFu)\nCTA: Save buat langsung dipraktikkan sebelum masuk Januari 2027
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-005!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-005!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-006@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20261229T183000
+DTEND;TZID=Asia/Jakarta:20261229T190000
+SUMMARY:Upload CP-006 (Carousel) [Audit Akhir Tahun]
+DESCRIPTION:Hook: Audit Bisnis Akhir Tahun: 7 Angka Wajib Kamu Cek Sebelum Masuk 2027.\nPilar: CASHFLOW & MARGIN (MoFu)\nCTA: Komen 'CLARITY' untuk dapat lembar audit gratis via DM
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-006!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-006!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-007@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20261231T183000
+DTEND;TZID=Asia/Jakarta:20261231T190000
+SUMMARY:Upload CP-007 (Reels Demo) [Malam Tahun Baru]
+DESCRIPTION:Hook: Jangan Bikin Resolusi Bisnis 2027 Sebelum Isi 1 Lembar Blueprint 90 Hari Ini.\nPilar: SOLUSI & DEMO (BoFu)\nCTA: Komen 'CLARITY' sekarang untuk akses gratis sebelum 2027
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-007!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-007!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-008@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270101T183000
+DTEND;TZID=Asia/Jakarta:20270101T190000
+SUMMARY:Upload CP-008 (Reels Pendek) [Tahun Baru & 1.1]
+DESCRIPTION:Hook: Beda Orang yang Cuma Punya Resolusi vs Orang yang Punya Sistem di 2027.\nPilar: FAKTA BISNIS (ToFu)\nCTA: Share ke Story kalau 2027 adalah tahunmu bangun sistem
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-008!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-008!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-009@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270103T183000
+DTEND;TZID=Asia/Jakarta:20270103T190000
+SUMMARY:Upload CP-009 (Carousel) [Minggu Pertama 2027]
+DESCRIPTION:Hook: Roadmap Mulai Bisnis dari Nol di 2027 (Tanpa Bakar Modal Besar).\nPilar: SISTEM BISNIS (MoFu)\nCTA: Save roadmap ini sebagai panduan kuartal 1 tahun 2027
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-009!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-009!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-010@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270105T183000
+DTEND;TZID=Asia/Jakarta:20270105T190000
+SUMMARY:Upload CP-010 (Faceless Reels)
+DESCRIPTION:Hook: Kenapa Warung Kopi Sepi Ini Lebih Untung dari Cafe Estetik yang Viral?\nPilar: STUDI KASUS (ToFu)\nCTA: Share ke temanmu yang lagi rencana buka bisnis F&B
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-010!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-010!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-011@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270107T183000
+DTEND;TZID=Asia/Jakarta:20270107T190000
+SUMMARY:Upload CP-011 (Carousel)
+DESCRIPTION:Hook: Cara Gaji Diri Sendiri Sebagai Owner Pemula (Biar Gak Nyomot Duit Usaha).\nPilar: CASHFLOW & MARGIN (MoFu)\nCTA: Save biar keuangan pribadi & bisnismu gak saling bunuh
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-011!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-011!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-012@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270109T183000
+DTEND;TZID=Asia/Jakarta:20270109T190000
+SUMMARY:Upload CP-012 (Reels Demo)
+DESCRIPTION:Hook: Intip Cara Memetakan Target Profit 10 Juta/Bulan Pakai 1 Lembar Kerja Ini.\nPilar: SOLUSI & DEMO (BoFu)\nCTA: Komen 'CLARITY' kalau mau lembar kerjanya gratis
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-012!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-012!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-013@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270111T183000
+DTEND;TZID=Asia/Jakarta:20270111T190000
+SUMMARY:Upload CP-013 (Faceless Reels)
+DESCRIPTION:Hook: Rahasia Brand Lokal Bisa Jualan Terus Tanpa Perang Harga di Marketplace.\nPilar: STUDI KASUS (ToFu)\nCTA: Follow @crazypreneur_ untuk bedah strategi brand lainnya
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-013!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-013!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-014@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270113T183000
+DTEND;TZID=Asia/Jakarta:20270113T190000
+SUMMARY:Upload CP-014 (Carousel)
+DESCRIPTION:Hook: Tes Validasi 48 Jam: Cara Cek Produkmu Laku Sebelum Keluar Modal Produksi.\nPilar: SISTEM BISNIS (MoFu)\nCTA: Save dulu sebelum kamu keluarin modal jutaan
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-014!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-014!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-015@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270115T183000
+DTEND;TZID=Asia/Jakarta:20270115T190000
+SUMMARY:Upload CP-015 (Reels Pendek)
+DESCRIPTION:Hook: Diskon Terus-Terusan Itu Bukan Strategi Marketing\, Tapi Tanda Positioning Lemah.\nPilar: FAKTA BISNIS (ToFu)\nCTA: Pernah terjebak perang diskon? Cerita di komentar
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-015!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-015!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-016@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270117T183000
+DTEND;TZID=Asia/Jakarta:20270117T190000
+SUMMARY:Upload CP-016 (Carousel)
+DESCRIPTION:Hook: Rumus Hitung HPP & Harga Jual Biar Gak Cuma 'Capek doang'.\nPilar: CASHFLOW & MARGIN (MoFu)\nCTA: Save & share ke partner bisnismu biar gak salah pasang harga
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-016!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-016!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-017@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270119T183000
+DTEND;TZID=Asia/Jakarta:20270119T190000
+SUMMARY:Upload CP-017 (Faceless Reels)
+DESCRIPTION:Hook: Kenapa Produk Digital Bisa Punya Margin 80% Tanpa Gudang & Tanpa Stok?\nPilar: STUDI KASUS (ToFu)\nCTA: Save kalau kamu berencana bangun aset produk digital di 2027
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-017!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-017!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-018@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270121T183000
+DTEND;TZID=Asia/Jakarta:20270121T190000
+SUMMARY:Upload CP-018 (Carousel)
+DESCRIPTION:Hook: 5 Strategi Pricing Psikologis Biar Pelanggan Beli Tanpa Minta Diskon.\nPilar: SISTEM BISNIS (MoFu)\nCTA: Save & terapkan salah satunya minggu depan
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-018!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-018!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-019@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270123T183000
+DTEND;TZID=Asia/Jakarta:20270123T190000
+SUMMARY:Upload CP-019 (Carousel)
+DESCRIPTION:Hook: Dari Catatan Keuangan Berantakan di Chat WA -> Rapi Otomatis dalam 5 Menit/Hari.\nPilar: SOLUSI & DEMO (BoFu)\nCTA: Komen 'CASHFLOW' buat masuk waitlist harga early bird
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-019!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-019!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-020@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270125T183000
+DTEND;TZID=Asia/Jakarta:20270125T190000
+SUMMARY:Upload CP-020 (Carousel) [Payday Januari]
+DESCRIPTION:Hook: Aturan 24 Jam Setelah Gajian / Omzet Masuk (Biar Uang Gak Lenyap Minggu Pertama).\nPilar: CASHFLOW & MARGIN (MoFu)\nCTA: Save & jalankan aturan ini hari ini juga
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-020!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-020!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-021@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270127T183000
+DTEND;TZID=Asia/Jakarta:20270127T190000
+SUMMARY:Upload CP-021 (Faceless Reels) [H-12 Pra-Ramadan]
+DESCRIPTION:Hook: Ramadan Tinggal 2 Minggu Lagi: 4 Persiapan UMKM yang Omzetnya Meledak Tiap Puasa.\nPilar: STUDI KASUS (ToFu)\nCTA: Share ke temanmu yang mau jualan di Ramadan 2027
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-021!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-021!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-022@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270128T183000
+DTEND;TZID=Asia/Jakarta:20270128T190000
+SUMMARY:Upload CP-022 (Reels Demo) [Pra-Launch Batch 1]
+DESCRIPTION:Hook: Full Tour Template Cashflow & Kalkulator HPP @crazypreneur_ (Anti Ribet Pemula).\nPilar: SOLUSI & DEMO (BoFu)\nCTA: Komen 'CASHFLOW' untuk detail & link akses Batch 1
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-022!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-022!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-023@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270129T183000
+DTEND;TZID=Asia/Jakarta:20270129T190000
+SUMMARY:Upload CP-023 (Carousel)
+DESCRIPTION:Hook: Mental Karyawan vs Mental Pemilik Sistem: 6 Perbedaan Cara Ambil Keputusan.\nPilar: FAKTA BISNIS (ToFu)\nCTA: Slide nomor berapa yang paling menohok buatmu? Komen di bawah
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-023!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-023!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-024@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270130T183000
+DTEND;TZID=Asia/Jakarta:20270130T190000
+SUMMARY:Upload CP-024 (Carousel)
+DESCRIPTION:Hook: SOP 1 Halaman: Cara Bikin Bisnis Tetap Jalan Walau Kamu Lagi Sakit/Sibuk.\nPilar: SISTEM BISNIS (MoFu)\nCTA: Komen 'SISTEM' kalau mau contoh struktur SOP-nya
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-024!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-024!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-025@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270131T183000
+DTEND;TZID=Asia/Jakarta:20270131T190000
+SUMMARY:Upload CP-025 (Carousel) [Launch Batch 1]
+DESCRIPTION:Hook: RESMI DIBUKA Batch 1: Cashflow & Clarity Kit (Bonus + Harga Early Bird 72 Jam).\nPilar: SOLUSI & DEMO (BoFu)\nCTA: Komen 'KIT' sekarang atau klik link di bio sebelum harga naik
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-025!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-025!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-026@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270202T183000
+DTEND;TZID=Asia/Jakarta:20270202T190000
+SUMMARY:Upload CP-026 (Faceless Reels) [Tanggal Kembar 2.2]
+DESCRIPTION:Hook: Psikologi Promo Tanggal Kembar 2.2: Cara Manfaatkan Momen Tanpa Membunuh Margin.\nPilar: STUDI KASUS (ToFu)\nCTA: Save kalau kamu sering bikin promo tanggal kembar
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-026!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-026!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-027@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270204T183000
+DTEND;TZID=Asia/Jakarta:20270204T190000
+SUMMARY:Upload CP-027 (Carousel) [H-4 Pra-Ramadan]
+DESCRIPTION:Hook: 3 Laporan Keuangan Paling Simpel yang Wajib Dipahami Pemula (Bukan Akuntansi Ribet).\nPilar: CASHFLOW & MARGIN (MoFu)\nCTA: Save buat pegangan dasar keuangan usahamu
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-027!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-027!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-028@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270206T183000
+DTEND;TZID=Asia/Jakarta:20270206T190000
+SUMMARY:Upload CP-028 (Faceless Reels) [Imlek 2578 (6 Feb)]
+DESCRIPTION:Hook: 5 Prinsip Cashflow & Budaya Dagang Tionghoa yang Bikin Bisnis Bertahan Lintas Generasi.\nPilar: STUDI KASUS (ToFu)\nCTA: Follow @crazypreneur_ untuk studi kasus bisnis & mental uang
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-028!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-028!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-029@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270208T183000
+DTEND;TZID=Asia/Jakarta:20270208T190000
+SUMMARY:Upload CP-029 (Carousel) [1 Ramadan 1448 H]
+DESCRIPTION:Hook: Playbook Bisnis Ramadan 30 Hari: Cara Kejar Omzet 3x Lipat Tanpa Kehabisan Napas.\nPilar: SISTEM BISNIS (MoFu)\nCTA: Save playbook ini buat pegangan 30 hari ke depan
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-029!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-029!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-030@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270210T183000
+DTEND;TZID=Asia/Jakarta:20270210T190000
+SUMMARY:Upload CP-030 (Carousel) [Ramadan Minggu 1]
+DESCRIPTION:Hook: Rumus Hitung Modal & Margin Bisnis Musiman Ramadan (Biar Gak Cuma Ramai Doang).\nPilar: CASHFLOW & MARGIN (MoFu)\nCTA: Share ke temanmu yang jualan takjil\, baju\, atau hampers
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-030!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-030!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-031@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270212T183000
+DTEND;TZID=Asia/Jakarta:20270212T190000
+SUMMARY:Upload CP-031 (Faceless Reels)
+DESCRIPTION:Hook: Bagaimana Solopreneur Faceless Bisa Raup Puluhan Juta/Bulan dari Template Sederhana?\nPilar: STUDI KASUS (ToFu)\nCTA: Follow @crazypreneur_ kalau mau belajar bangun bisnis digital rapi
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-031!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-031!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-032@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270214T183000
+DTEND;TZID=Asia/Jakarta:20270214T190000
+SUMMARY:Upload CP-032 (Carousel) [Hari Valentine (14 Feb)]
+DESCRIPTION:Hook: Strategi Seasonal Bundling (Valentine & Hampers): Naikkan Nilai Order 2x Tanpa Diskon.\nPilar: SISTEM BISNIS (MoFu)\nCTA: Save buat ide paket jualan Ramadan & Lebaran nanti
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-032!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-032!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-033@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270216T183000
+DTEND;TZID=Asia/Jakarta:20270216T190000
+SUMMARY:Upload CP-033 (Reels Pendek)
+DESCRIPTION:Hook: Follower 100 Ribu Tapi Nol Penjualan? Ini 3 Kebocoran Funnel yang Sering Terjadi.\nPilar: FAKTA BISNIS (ToFu)\nCTA: Komen 'FUNNEL' kalau mau dibahas lebih dalam di Carousel
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-033!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-033!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-034@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270218T183000
+DTEND;TZID=Asia/Jakarta:20270218T190000
+SUMMARY:Upload CP-034 (Reels Demo) [Ramadan Minggu 2]
+DESCRIPTION:Hook: Cara Cek Produk Mana yang Diam-Diam Merugikan Usahamu dalam 2 Menit.\nPilar: SOLUSI & DEMO (BoFu)\nCTA: Komen 'CASHFLOW' untuk dapatkan templatenya
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-034!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-034!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-035@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270220T183000
+DTEND;TZID=Asia/Jakarta:20270220T190000
+SUMMARY:Upload CP-035 (Carousel)
+DESCRIPTION:Hook: Perbedaan Margin vs Markup yang Sering Bikin Pebisnis Pemula Salah Hitung Untung.\nPilar: CASHFLOW & MARGIN (MoFu)\nCTA: Save biar gak pernah ketukar lagi saat hitung harga
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-035!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-035!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-036@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270222T183000
+DTEND;TZID=Asia/Jakarta:20270222T190000
+SUMMARY:Upload CP-036 (Faceless Reels) [Peak PO Hampers]
+DESCRIPTION:Hook: Strategi Pre-Order & DP 50%: Cara Modal Berputar Jelang Lebaran Tanpa Berutang.\nPilar: STUDI KASUS (ToFu)\nCTA: Share ke teman UMKM yang lagi dikejar orderan Ramadan
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-036!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-036!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-037@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270224T183000
+DTEND;TZID=Asia/Jakarta:20270224T190000
+SUMMARY:Upload CP-037 (Carousel)
+DESCRIPTION:Hook: 5 Tools Gratis untuk Anak Muda yang Bangun Bisnis Sendirian (Solopreneur Stack 2027).\nPilar: SISTEM BISNIS (MoFu)\nCTA: Komen 'TOOLS' kalau mau daftar link & fungsinya
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-037!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-037!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-038@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270225T183000
+DTEND;TZID=Asia/Jakarta:20270225T190000
+SUMMARY:Upload CP-038 (Carousel) [Payday Feb & Pra-THR]
+DESCRIPTION:Hook: Rumus Alokasi Gaji & THR 2027 Biar Gak Habis dalam 7 Hari (Ada Porsi Modal Aset).\nPilar: CASHFLOW & MARGIN (MoFu)\nCTA: Save sekarang sebelum uang THR cair dan langsung habis
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-038!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-038!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-039@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270226T183000
+DTEND;TZID=Asia/Jakarta:20270226T190000
+SUMMARY:Upload CP-039 (Reels Pendek)
+DESCRIPTION:Hook: Jangan Pinjam Modal Besar untuk Bisnis yang Belum Terbukti Untung dari Modal Kecil.\nPilar: FAKTA BISNIS (ToFu)\nCTA: Setuju? Share ke Story biar makin banyak yang sadar
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-039!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-039!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-040@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270227T183000
+DTEND;TZID=Asia/Jakarta:20270227T190000
+SUMMARY:Upload CP-040 (Carousel) [Social Proof Batch 1]
+DESCRIPTION:Hook: Bedah Kasus Pembeli: Bagaimana Usaha Kecil Ini Hemat 3 Juta/Bulan Setelah Rapikan Cashflow.\nPilar: SOLUSI & DEMO (BoFu)\nCTA: Komen 'KIT' kalau kamu mau rapikan cashflow bulan ini juga
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-040!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-040!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-041@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270228T183000
+DTEND;TZID=Asia/Jakarta:20270228T190000
+SUMMARY:Upload CP-041 (Carousel) [H-10 Lebaran / THR]
+DESCRIPTION:Hook: Kesalahan Fatal Saat Cashflow Mulai Ramai di Ramadan (Bikin Bisnis Kolaps Pasca-Lebaran).\nPilar: CASHFLOW & MARGIN (MoFu)\nCTA: Save sebagai pengingat penting di minggu puncak penjualan
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-041!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-041!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-042@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270301T183000
+DTEND;TZID=Asia/Jakarta:20270301T190000
+SUMMARY:Upload CP-042 (Faceless Reels) [Minggu Cair THR]
+DESCRIPTION:Hook: 5 Kesalahan Kelola Uang THR yang Bikin Keuangan Boncos Sampai Bulan April.\nPilar: CASHFLOW & MARGIN (MoFu)\nCTA: Share ke teman atau keluarga yang minggu ini cair THR
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-042!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-042!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-043@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270303T183000
+DTEND;TZID=Asia/Jakarta:20270303T190000
+SUMMARY:Upload CP-043 (Carousel) [Tanggal Kembar 3.3]
+DESCRIPTION:Hook: Spesial 3.3: Investasi Terbaik dari Sebagian THR-mu — Rapikan Sistem Bisnis Sebelum Q2.\nPilar: SOLUSI & DEMO (BoFu)\nCTA: Komen '33' sekarang untuk klaim akses promo 48 jam
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-043!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-043!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-044@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270305T183000
+DTEND;TZID=Asia/Jakarta:20270305T190000
+SUMMARY:Upload CP-044 (Carousel) [H-5 Long Weekend]
+DESCRIPTION:Hook: Checklist 48 Jam Sebelum Libur Panjang Nyepi & Lebaran (10 Hari) Biar Bisnis Gak Kacau.\nPilar: SISTEM BISNIS (MoFu)\nCTA: Save checklist ini sebelum libur panjang dimulai
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-044!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-044!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-045@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270307T183000
+DTEND;TZID=Asia/Jakarta:20270307T190000
+SUMMARY:Upload CP-045 (Faceless Reels) [Pra-Nyepi & Libur]
+DESCRIPTION:Hook: Kenapa Bisnis Produk Digital & Langganan Tetap Dapat Uang Meski Owner Libur 10 Hari?\nPilar: STUDI KASUS (ToFu)\nCTA: Follow @crazypreneur_ kalau mau bangun aset bisnis otomatis
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-045!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-045!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-046@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270308T183000
+DTEND;TZID=Asia/Jakarta:20270308T190000
+SUMMARY:Upload CP-046 (Reels Pendek) [Nyepi 1949 & IWD]
+DESCRIPTION:Hook: Pelajaran Hari Tenang untuk Pebisnis: Keputusan Terbaik Lahir Saat Kamu Berhenti Sejenak.\nPilar: FAKTA BISNIS (ToFu)\nCTA: Simpan untuk pengingat di hari libur ini
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-046!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-046!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-047@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270310T183000
+DTEND;TZID=Asia/Jakarta:20270310T190000
+SUMMARY:Upload CP-047 (Carousel) [Idul Fitri 1448 H]
+DESCRIPTION:Hook: Selamat Idul Fitri 1448 H: Saatnya Kembali Fitri\, Rapikan Niat\, Sistem & Rezeki yang Berkah.\nPilar: FAKTA BISNIS (ToFu)\nCTA: Mohon maaf lahir & batin — tulis doa bisnismu di komentar
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-047!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-047!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-048@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270312T183000
+DTEND;TZID=Asia/Jakarta:20270312T190000
+SUMMARY:Upload CP-048 (Faceless Reels) [Cuti Bersama Lebaran]
+DESCRIPTION:Hook: Pelajaran Bisnis dari Puncak Mudik & Oleh-Oleh: Kenapa Kemudahan Mengalahkan Harga Murah?\nPilar: STUDI KASUS (ToFu)\nCTA: Share insight ini ke sesama pebisnis
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-048!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-048!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-049@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270314T183000
+DTEND;TZID=Asia/Jakarta:20270314T190000
+SUMMARY:Upload CP-049 (Carousel) [Akhir Long Weekend]
+DESCRIPTION:Hook: Dompet & Kas Menipis Pasca-Lebaran? Ini Plan Reset Keuangan 14 Hari.\nPilar: CASHFLOW & MARGIN (MoFu)\nCTA: Save buat dieksekusi mulai besok pagi
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-049!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-049!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-050@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270316T183000
+DTEND;TZID=Asia/Jakarta:20270316T190000
+SUMMARY:Upload CP-050 (Carousel) [Hari Kerja Pasca-Cuti]
+DESCRIPTION:Hook: Cara Bangkitkan Lagi Penjualan yang Sepi Pasca-Lebaran (Post-Holiday Rebound).\nPilar: SISTEM BISNIS (MoFu)\nCTA: Save biar omzet akhir Maret tetap aman
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-050!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-050!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-051@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270318T183000
+DTEND;TZID=Asia/Jakarta:20270318T190000
+SUMMARY:Upload CP-051 (Faceless Reels)
+DESCRIPTION:Hook: Hati-Hati 'Profit di Kertas': Kenapa Laporan Untung Tapi Uang Tunai Kosong?\nPilar: CASHFLOW & MARGIN (MoFu)\nCTA: Share ke partner bisnismu yang sering bingung soal ini
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-051!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-051!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-052@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270320T183000
+DTEND;TZID=Asia/Jakarta:20270320T190000
+SUMMARY:Upload CP-052 (Reels Demo) [Sneak Peek Produk #2]
+DESCRIPTION:Hook: Intip 1 Dashboard untuk Atur Tugas\, SOP\, Konten & Cashflow Bisnis Pemula (Notion OS).\nPilar: SOLUSI & DEMO (BoFu)\nCTA: Komen 'OS' untuk masuk daftar tunggu harga rilis perdana
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-052!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-052!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-053@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270322T183000
+DTEND;TZID=Asia/Jakarta:20270322T190000
+SUMMARY:Upload CP-053 (Faceless Reels)
+DESCRIPTION:Hook: Strategi 'Loss Leader': Kenapa Brand Besar Sengaja Jual Produk Pertama Murah Banget?\nPilar: STUDI KASUS (ToFu)\nCTA: Follow @crazypreneur_ untuk belajar strategi bisnis seperti ini
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-053!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-053!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-054@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270324T183000
+DTEND;TZID=Asia/Jakarta:20270324T190000
+SUMMARY:Upload CP-054 (Carousel)
+DESCRIPTION:Hook: Cara Bikin Penawaran (Offer) yang Sulit Ditolak Pembeli (Rumus Value Equation).\nPilar: SISTEM BISNIS (MoFu)\nCTA: Save sebelum kamu bikin promo bulan April
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-054!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-054!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-055@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270325T183000
+DTEND;TZID=Asia/Jakarta:20270325T190000
+SUMMARY:Upload CP-055 (Carousel) [Payday Maret]
+DESCRIPTION:Hook: Aturan Alokasi Profit Kuartal 1: Berapa Persen Diputar Lagi vs Disimpan?\nPilar: CASHFLOW & MARGIN (MoFu)\nCTA: Save untuk evaluasi gajian & profit akhir bulan ini
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-055!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-055!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-056@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270327T183000
+DTEND;TZID=Asia/Jakarta:20270327T190000
+SUMMARY:Upload CP-056 (Carousel) [Launch Produk #2]
+DESCRIPTION:Hook: RESMI RILIS: Notion Business OS Pemula — Kendalikan Seluruh Bisnismu dari 1 Layar.\nPilar: SOLUSI & DEMO (BoFu)\nCTA: Komen 'OS' sekarang untuk akses harga rilis perdana
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-056!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-056!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-057@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270329T183000
+DTEND;TZID=Asia/Jakarta:20270329T190000
+SUMMARY:Upload CP-057 (Carousel) [H-2 Deadline SPT]
+DESCRIPTION:Hook: Deadline SPT 31 Maret: Kenapa Pebisnis Muda Wajib Melek Pembukuan & Pajak Sejak Awal?\nPilar: CASHFLOW & MARGIN (MoFu)\nCTA: Share ke teman pebisnis yang belum lapor SPT sebelum 31 Maret
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-057!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-057!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-058@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270330T183000
+DTEND;TZID=Asia/Jakarta:20270330T190000
+SUMMARY:Upload CP-058 (Carousel) [Tutup Q1 2027]
+DESCRIPTION:Hook: Evaluasi 90 Hari Pertama 2027: 5 Pertanyaan Wajib Sebelum Masuk Kuartal 2.\nPilar: SISTEM BISNIS (MoFu)\nCTA: Save & lakukan review 30 menit malam ini
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-058!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-058!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-post-CP-059@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20270331T183000
+DTEND;TZID=Asia/Jakarta:20270331T190000
+SUMMARY:Upload CP-059 (Reels Demo) [Tutup Q1 & Deadline SPT]
+DESCRIPTION:Hook: Tutup Q1 dengan Rapi: Paket Lengkap Q2 Business Reset Bundle (Cashflow Kit + Notion OS).\nPilar: SOLUSI & DEMO (BoFu)\nCTA: Komen 'BUNDLE' atau klik link di bio (terakhir hari ini)
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:1 Jam Lagi Upload CP-059!
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:15 Menit Lagi Upload CP-059!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-batch-sabtu@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20261219T090000
+DTEND;TZID=Asia/Jakarta:20261219T110000
+RRULE:FREQ=WEEKLY;BYDAY=SA;COUNT=52
+SUMMARY:Batching Sabtu: Riset & Skrip Konten @crazypreneur_
+DESCRIPTION:Tulis skrip 4-5 konten minggu depan di Google Sheets.
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Waktunya Batching Skrip!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-batch-minggu@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20261220T090000
+DTEND;TZID=Asia/Jakarta:20261220T120000
+RRULE:FREQ=WEEKLY;BYDAY=SU;COUNT=52
+SUMMARY:Batching Minggu: Desain & Edit Video @crazypreneur_
+DESCRIPTION:Selesaikan desain Carousel & edit Faceless Reels lalu jadwalkan di Meta Business Suite.
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Waktunya Batching Desain/Edit!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cp-eval-minggu@crazypreneur
+DTSTART;TZID=Asia/Jakarta:20261220T200000
+DTEND;TZID=Asia/Jakarta:20261220T203000
+RRULE:FREQ=WEEKLY;BYDAY=SU;COUNT=52
+SUMMARY:Evaluasi Mingguan & Isi Weekly Analytics @crazypreneur_
+DESCRIPTION:Isi Follower, Reach, Saves, Leads & Sales di tab Weekly Analytics.
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:Waktunya Evaluasi Mingguan!
+END:VALARM
+END:VEVENT
+END:VCALENDAR
